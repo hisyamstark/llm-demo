@@ -1,9 +1,7 @@
-# LLM Demo — Colab T4 GPU Server + Prompt Playground
+# LLM Demo — Automated Colab T4 GPU Playground
 
-Run an open-weights 4B–8B model on Google Colab's free T4 GPU via Ollama + Cloudflare Quick Tunnel (no API keys or ngrok signup) and stream responses in `playground.html`.
+Seamless workflow with zero URL copy-pasting:
 
-## Quickstart
-1. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hisyamstark/llm-demo/blob/main/colab/ollama_t4_server.ipynb) — open `colab/ollama_t4_server.ipynb` in Google Colab.
-2. Set **Runtime → Change runtime type → T4 GPU**, pick a model, and **Run all**.
-3. Copy the printed `https://<random>.trycloudflare.com` URL.
-4. Open `playground.html` in your browser, paste the URL, click **Connect**, and start prompting.
+1. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hisyamstark/llm-demo/blob/main/colab/ollama_t4_server.ipynb) — select **T4 GPU** and click **Run all**.
+2. *(One-time setup for full automation)* Add a GitHub token with `gist` scope as Colab Secret `GH_GIST_TOKEN`. Colab will auto-publish its live tunnel URL so https://amirulhisyam.com/llm-demo/ connects automatically on open.
+3. Even without a token, click the **Open Live Playground** button printed in Cell 5 — it opens https://amirulhisyam.com/llm-demo/ pre-connected with zero copy-paste.
